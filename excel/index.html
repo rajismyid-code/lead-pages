@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Excel Dashboard: dummy data + prompts</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+  <div class="brand"><b>Office lo AI</b> · Rajesh</div>
+  <h1>Claude తో Excel Dashboard: files + 3 prompts 📊</h1>
+  <p class="lede">Video లో వాడిన dummy data ఇదే. Claude లో upload చేసి, prompts ని వరుసగా paste చేయండి.</p>
+  <p class="note">⚠️ అంతా dummy data. మీ company data ని personal AI account లో paste చేయకండి; మీ company AI policy చూడండి.</p>
+  <p><a href="dummy-sales-jun-nov-2026.csv" download>⬇️ Dummy data (CSV, 240 rows)</a></p>
+  <p><a href="sales-dashboard-jun-nov-2026.xlsx" download>⬇️ Prompt 2 తర్వాత Claude ఇచ్చిన Excel file (5 Dec 2026)</a></p>
+  <div class="card copyable"><div class="label">Prompt 1</div><pre>This is dummy sales data (CSV). Before building anything: 1) list every data problem you find (duplicate Order IDs, spelling variants in Region, blank cells, odd date formats), with the Order ID of each; 2) say how you would fix each one; 3) give the row count before and after cleaning. Don't change anything yet.</pre></div>
+  <div class="card copyable"><div class="label">Prompt 2</div><pre>Now clean it the way you proposed and create an Excel file (.xlsx) with three sheets: "Clean Data"; "Dashboard" with total revenue, revenue by region, by product and by month (with charts) and the top 3 sales reps, all calculated with Excel formulas such as SUMIFS that point to Clean Data, so the numbers update if the data changes; and "Checks" showing the row count and the total revenue calculated two different ways.</pre></div>
+  <div class="card copyable"><div class="label">Prompt 3</div><pre>Make Revenue a Units x Unit Price formula in every row so the dashboard updates when units or prices change. Give me the updated .xlsx.</pre></div>
+</main>
+<script src="../copy.js"></script>
+</body>
+</html>
